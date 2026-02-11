@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+h2{
+color:blue;
+text-align:center;
+}
+table{
+text-align:center;
+border: 2px solid black;
+padding: 20px;
+width: 300px;
+height:200px;
+ margin: auto; 
+}
+</style>
+</head>
+<body>
+<h2>Book Registration</h2>
+<form method="post" action="register">
+	<table>
+		<tr>
+			<th>Book Name</th>
+			<td><input type="text" name="bookName"></td>
+		</tr>
+		
+		<tr>
+			<th>Book Edition</th>
+			<td><input type="text" name="bookEdition"></td>
+		</tr>
+		<tr>
+			<th>Book Price</th>
+			<td><input type="text" name="bookPrice"></td>
+		</tr>
+		
+		<tr>
+			<td><input type="submit" value="register"></td>
+			<td><input type="reset" value="cancel"></td>
+		</tr>
+	</table>
+	<a href="bookList">Book List</a>
+</form>
+</body>
+</html>
